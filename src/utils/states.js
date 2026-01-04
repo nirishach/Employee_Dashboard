@@ -1,0 +1,37 @@
+// List of Indian states (add more as needed)
+const states = [
+  "Andhra Pradesh",
+  "Karnataka",
+  "Tamil Nadu",
+  "Kerala",
+  "Telangana",
+  "Maharashtra",
+  "Gujarat",
+  "Delhi",
+  "West Bengal",
+  "Uttar Pradesh",
+    "Rajasthan",
+    "Punjab",
+    "Haryana",
+    "Bihar",
+    "Odisha",
+    "Chhattisgarh",
+    "Jharkhand",
+    "Madhya Pradesh",
+    "Assam",
+    "Goa",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Sikkim",
+    "Tripura",
+    "Arunachal Pradesh",
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Jammu and Kashmir",
+    "Ladakh",
+
+];
+
+export default states;
